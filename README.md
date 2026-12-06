@@ -40,9 +40,9 @@ language. They are bundled into the plugin when it is built.
 ## Publishing
 
 `npm run build` must produce `dist/plugin.js` as a single file without
-`import` statements or `import()`, which the Rollup config here does. The
-CI in `.github/workflows/check.yml` runs the checks of the plugin mirror on
-every push.
+`import` statements or `import()`, which the Rollup config here does.
+`npm run check` runs the checks of the plugin mirror on the build; the CI
+in `.github/workflows/check.yml` runs them on every push.
 
 1. Raise `version` in `manifest.json`, commit, and publish a GitHub release
    whose tag is that version, such as `1.0.0` or `v1.0.0`. Its release notes
