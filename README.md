@@ -14,7 +14,9 @@ everything a plugin can use.
    `version`.
 3. Rename the elements in `src/plugin.js` so that their names start with
    your key, e.g. `dna-stats-overview`.
-4. Choose a license for your plugin and add it.
+4. Put your name in `LICENSE`. The template uses the MIT licence; another
+   open source licence works too, but the plugin mirror publishes only
+   plugins with one.
 
 ## Developing
 
