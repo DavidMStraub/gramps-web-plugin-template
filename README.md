@@ -11,7 +11,8 @@ everything a plugin can use.
 2. In `manifest.json`, choose a `key`: lowercase words joined by hyphens,
    such as `dna-stats`. It names the plugin in the app, so it must not be
    taken on the mirror you publish to. Set `name`, `description` and
-   `version`.
+   `version`, and translate the first two under `translations`, or remove
+   that field.
 3. Rename the elements in `src/plugin.js` so that their names start with
    your key, e.g. `dna-stats-overview`.
 4. Put your name in `LICENSE`. The template uses the MIT licence; another
@@ -37,7 +38,9 @@ and reload: Gramps Web loads the plugin from there, and lists it under
 Settings → Plugins.
 
 Translations go in `translations/<lang>.json`, one object of strings per
-language. They are bundled into the plugin when it is built.
+language. They are bundled into the plugin when it is built. The plugin's
+name and description are translated in `manifest.json` instead, since Gramps
+Web shows them before it loads the plugin.
 
 ## Publishing
 
